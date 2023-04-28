@@ -1,1 +1,1 @@
-Welcome to the Team-Peaches wiki!
+Hi and Welcome to the Project Wiki of Team 🍑 **Peaches **🍑 
