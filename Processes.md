@@ -6,6 +6,7 @@ The AS IS process is described and modelled as a strategic process model accordi
 ![image](https://user-images.githubusercontent.com/105595416/235209658-693d9eaa-1ef0-44a8-bd01-3e3a899cc958.png)
 
 **Pains**
+
 Because not all relevant information were transparent before the candidates prepared and submitted their dossier, the HR and line manager spent time on dossiers they wouldn’t have received otherwise. In addition, the candidates who submitted their dossiers without fulfilling the must-criteria’s or without knowing the relevant salary range spent time and effort for the waste as well. Their motivation and attitude towards the company decreases quite fast, if they later in the process realize that their application was for the waste already at the beginning. These circumstances reduce efficiency and damages the reputation of a company and its employer branding as well.
 
 ## Process Description
@@ -22,6 +23,7 @@ In order to keep the process lean and to reach a stable process flow, the projec
 ![image](https://user-images.githubusercontent.com/105595416/235209912-40edff6c-b978-4c11-b119-ce91631e89b9.png)
 
 **Gains**
+
 Thanks to the digitalized processes, the first shortlist includes already only candidates who are aware of their “candidates-position-fit” and the applicable salary range. Both the candidates and the hiring company do not waste time and effort for unmatching applications.
 
 ## Process Description
