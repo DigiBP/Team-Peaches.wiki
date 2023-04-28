@@ -2,6 +2,7 @@
 The AS IS process is described and modelled as a strategic process model according to Freund & Rücker (Freund & Rücker, 2019). This enables the involved stakeholders a basic understanding of the current situation on a high level.
 
 **Stakeholders**
+
 ![image](https://user-images.githubusercontent.com/105595416/235209658-693d9eaa-1ef0-44a8-bd01-3e3a899cc958.png)
 
 **Pains**
@@ -17,6 +18,7 @@ The starting point for the process in scope is a job advertisement that is ready
 In order to keep the process lean and to reach a stable process flow, the project team decided to split the former AS IS process into three single processes. This approach ensures that the single processes can be used as a trigger for other ones and that each application can be processed as an instance.
 
 **Stakeholders**
+
 ![image](https://user-images.githubusercontent.com/105595416/235209912-40edff6c-b978-4c11-b119-ce91631e89b9.png)
 
 **Gains**
