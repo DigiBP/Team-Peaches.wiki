@@ -4,7 +4,10 @@ In this chapter, the different features regarding digitalization, automation, an
 These features were developed and released within sprint 2 and 3.
 
 ## Process Trigger
-The process starts with a finalized job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process is simulated on postman.
+The process starts with a finalized job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process is simulated with postman.
+It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
+
+## Create Business Key for Job Advertisement
 
 # Innovation Features
 These features evolved during sprint 4.
