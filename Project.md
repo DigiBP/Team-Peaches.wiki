@@ -24,5 +24,5 @@ The project team decided to use three main applications/ suites to realize the p
 
 Collaboration within the team is done with Microsoft Office Solutions.
 
-# Mentor, Coach and Maintainer
-@ Maja Spahic
+# Literature
+Freund, J., & Rücker, B. (2019). Praxishandbuch BPMN: Mit Einführung in DMN. Carl Hanser Verlag.
