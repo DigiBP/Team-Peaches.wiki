@@ -26,16 +26,24 @@ In order to keep the process lean and to reach a stable process flow, the projec
 
 Thanks to the digitalized processes, the first shortlist includes already only candidates who are aware of their “candidates-position-fit” and the applicable salary range. Both the candidates and the hiring company do not waste time and effort for unmatching applications.
 
-## Process Description
+
+## Process 1: Job Advertisement to Applicant Information
+**Process Description**
 table
 
-
-## Process Documentation
-**Job Advertisement to Applicant Information**
+**Process Documentation**
 An HR manager has a finalized job advertisement for an open position. He or she captures needed meta data like wage grade, job title and text, office location and duration of job ad in a Camunda form. The system creates a specific business key for that open position and a related data folder on Google drive. In addition, the system generates a specific application form for that open position, stores that form on Google drive and inserts the new open position also in the overall job information spreadsheet on Google. Finally, the HR manager posts the job advertisement on one or several online job platforms with a direct link to the wage grade request form. As soon the duration of the job advertisement is expired, the HR manager receives a task in Camunda to deactivate the job ad and specific forms that were created only for this position. Depending on the number of received application dossiers, the non-interrupting sub-process for the intermediate Application Reviews took place one or several times since the job ad was published. The HR manager reviews and ranks all received dossiers before the responsible line manager is doing the same. As soon all dossiers are reviewed and ranked, the HR manager invites desirable candidates for a first interview and sends a rejection to non-suitable candidates. In parallel, the system extracts statistical data regarding the published job ad, anonymizes this data and stores it to Google drive.
 
-**Salary Request to Application Storage**
+## Process 2: Salary Request to Application Storage
+**Process Description**
+table
+
+**Process Documentation**
 Potential candidates can check their “candidate-position-fit” with the possible salary range for the open position. The process starts with a digital form that is completed by the candidate. This form collects information like age, education, experience, main skills and if the candidate has children below 16 years or not. All information is collected in a structured way by pre-defined cells. The process checks if the diploma criteria are fulfilled; if not, the candidate receives the appropriate information, and the process is already finished. If the diploma criteria are fulfilled, the process checks in parallel the maximum salary, the corresponding deduction factor, and the possible child/ educational allowances the potential candidate would get. All these factors are needed to calculate the approximate salary and the maximum salary a specific potential candidate would get. The system informs the candidate in a message and provides him or her directly with a corresponding link for a dossier submission. With this feedback, the potential candidate is either fully motivated to prepare and apply for the position, or the potential candidate is not more interested in the open position and doesn’t invest time for an application process without positive outcomes. If a potential candidate decides to apply officially for the position, the whole application dossier has to be prepared and submitted. After receiving this dossier, the system sends a confirmation to the official candidate, saves the candidate dossier accordingly in a new drive folder. If the potential candidate does not respond or submit a dossier after receiving the calculation outcome, the process gets finished after 10 days automatically.
 
-**Intermediate Application Review**
+## Process 3: Intermediate Application Review
+**Process Description**
+table
+
+**Process Documentation**
 Each submitted dossier creates a new row in a google sheet. The MAKE Scenario observes and counts all submissions; every time the mark of 10 unreviewed dossier is reached, it triggers a message flow to the process “Job Advertisement to Candidate Notification” and starts the non-interrupting sub-process “Intermediate Application Review”.
