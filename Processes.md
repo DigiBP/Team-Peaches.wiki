@@ -12,7 +12,7 @@ Because not all relevant information were transparent before the candidates prep
 ## Process Description
 table
 
-## Pocess Documentation
+## Process Documentation
 The starting point for the process in scope is a job advertisement that is ready for publishing and ends with the first shortlist of candidates who all fulfill the must-criteria. An HR manager has a finalized job advertisement for an open position and posts this on one or several online job platforms. All interested people are reading it, potential candidates prepare and submit their application dossier according to the available information from the job advertisement. The HR manager receives all submitted dossiers and creates a file for each candidate, before confirming the entrance of the application to each candidate. After a certain time, the responsible HR manager checks the dossiers of all applications received and categorizes the dossiers in three different groups. The responsible line manager does the same afterwards. After working on the dossiers, the HR manager invites all shortlist candidates (high potentials) for a first interview. In case enough first interviews are confirmed, the HR manager rejects all application of non-suitable candidates and deactivates the job advertisement. When not enough first round interviews are confirmed, the job advertisement is reposted by the HR manager again, maybe on other job portals additionally.
 
 # TO BE
