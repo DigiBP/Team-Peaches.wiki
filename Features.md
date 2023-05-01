@@ -8,7 +8,20 @@ These features were developed and released within sprint 2 and 3.
 The process starts with a finalized job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process is simulated with postman. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
 > Postman seemed to be the most easiest way to simulate the prior process that triggers the process in scope of this project.
 
-## Create Business Key for Job Advertisement
+## Check and specify job information
+
+## Create Business Key for job advertisement
+
+## Create folder for job advertisement
+
+## Create form for job advertisement
+
+## Insert jobinformation in job overview/ history
+
+## Finalize job form
+
+## Post job advertisement 
+google doc with link to dynamic google form
 
 # Innovation Features
 These features evolved during sprint 4.
