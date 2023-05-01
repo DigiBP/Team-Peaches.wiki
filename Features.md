@@ -16,7 +16,7 @@ The process starts with a finalized job advertisement from a previous process th
 
 ## Create form for job advertisement
 
-## Insert jobinformation in job overview/ history
+## Insert job information in job overview/ history
 
 ## Finalize job form
 
