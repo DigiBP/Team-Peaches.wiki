@@ -1,4 +1,4 @@
-In this chapter, the different features regarding digitalization, automation, and innovation are described.
+In this chapter, the developed features regarding digitalization, automation, and innovation are described.
 > Justifications are always written as a blockquote!
 
 # Digitalization and Automation Features
