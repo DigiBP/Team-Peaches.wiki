@@ -21,8 +21,8 @@ All incoming wage requests and application dossiers need to be mapped to a speci
 This step is managed with Make. a webhook is connected as execution listener to the Camunda workflow engine. As soon a new business key is created, the Make scenario generates using HTTP requests a new folder for that particular job advertisement on Google drive.
 > The automated generation of folders ensures that the folder structure stays consistent in naming and definition.
 
-## Create and safe forms for job ad and wage request
-??
+## Create forms for job ad and store in Google drive
+Create dynamic wage request forms...
 
 ## Insert job information in job overview/ history
 
