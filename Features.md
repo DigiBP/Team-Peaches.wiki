@@ -4,13 +4,13 @@ In this chapter, the developed features regarding digitalization, automation, an
 # Digitalization and Automation Features
 These features were developed and released within sprint 2 and 3.
 
-## Process Trigger
+## Trigger for process 1
 The process starts with a finalized job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process is simulated with postman. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
 > Postman seemed to be the most easiest way to simulate the prior process that triggers the process in scope of this project.
 
 ## Check and specify job information
 
-## Create Business Key for job advertisement
+## Create business key for job advertisement
 
 ## Create folder for job advertisement
 
@@ -18,10 +18,38 @@ The process starts with a finalized job advertisement from a previous process th
 
 ## Insert job information in job overview/ history
 
-## Finalize job form
-
 ## Post job advertisement 
 google doc with link to dynamic google form
+
+## Ask line manager to review application dossiers
+
+## Send rejection to not suitable applicants
+
+## Invite desirable applicants
+
+## Extract statistical data about published job advertisement
+
+## Delete data of rejected applicants
+
+## Trigger for process 2
+
+## Check if diploma criteria are fulfilled
+
+## Get maximum salary
+
+## Get deduction factor
+
+## get child and educational allowances
+
+## Calculate approximate salary
+
+## Send salary and link to applicant
+Send Approximate Salary, Maximum Salary and link to application form
+
+## Confirm reception of dossier
+
+## Save applicants data and files in data base
+
 
 # Innovation Features
 These features evolved during sprint 4.
