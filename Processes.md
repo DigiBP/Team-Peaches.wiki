@@ -9,6 +9,7 @@ The AS IS process is described and modelled as a strategic process model accordi
 | Line Manager  | The responsible manager who has a vacancy in his team or department, this person will take the last decision in the hiring process. The selected candidate will report directly to this manager as soon as he or she has started the new job.|
 
 **Pains**
+
 Beside missing digitalization and automation, not all relevant information are transparent before a candidate prepares and submits a dossier. That leads to the situation that the HR and line manager spend time on dossiers they wouldn’t have received otherwise. In addition, the candidates who submitted their dossiers without fulfilling the must-criteria’s or without knowing the relevant salary range, spent time and effort for the waste as well. Their motivation and attitude towards the company decreases quite fast, if they later in the process realize that their application was for the waste already at the beginning. These circumstances reduce efficiency and damages the reputation of a company and also its employer branding.
 
 ## Process Description
@@ -26,10 +27,11 @@ tbd
 In order to keep the process lean and to reach a stable process flow, the project team decided to split the former AS IS process into three single processes. This approach ensures that the single processes can be used as a trigger for other ones and that each application can be processed as an instance.
 
 **Stakeholders**
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| **Role** | **Description** |
+| :--- | :--- |
+| Applicant  | People who read the job advertisement and submit their application dossier in order to get an invitation for a first interview.  |
+| HR Manager  | The person that is responsible for the hiring process. He or she advices the line manager regarding candidate-position-fit and ensures that all HR regulations of the company and also the law are fulfilled.|
+| Line Manager  | The responsible manager who has a vacancy in his team or department, this person will take the last decision in the hiring process. The selected candidate will report directly to this manager as soon as he or she has started the new job.|
 
 **Gains**
 
