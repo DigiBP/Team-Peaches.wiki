@@ -2,7 +2,7 @@
 The AS IS process is described and modelled as a strategic process model according to Freund & Rücker (Freund & Rücker, 2019). This enables the involved stakeholders a basic understanding of the current situation on a high level.
 
 **Stakeholders**
-| **Role  **| **Description **|
+| **Role** | **Description** |
 | :--- | :--- |
 | Applicant  | People who read the job advertisement and submit their application dossier in order to get an invitation for a first interview.  |
 | HR Manager  | The person that is responsible for the hiring process. He or she advices the line manager regarding candidate-position-fit and ensures that all HR regulations of the company and also the law are fulfilled.|
