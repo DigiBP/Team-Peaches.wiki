@@ -20,8 +20,10 @@ The starting point for the process in scope is an approved staff application and
 ![image](https://user-images.githubusercontent.com/105595416/235841922-407d5dfa-c2d9-4124-a380-6f42ea72c861.png)
 
 
-# Digitalization Potenzial
-tbd
+# Digitalization and Optimization Potential
+The AS IS process is a manual process without digital links. The process offers two main approaches for improvement and digitalization. On the one hand, official and modeled tasks can be standardized, digitalized, (partially) automated and integrated. On the other hand, transparency and effectiveness can be increased by automating and integrating the check of job-applicant-fit. This is not modeled in the AS IS process, because this information check and exchange does not happen before an applicant decides to prepare and submit a dossier. In this step, prospective candidates for an advertised job receive information with just a few clicks as to whether the minimum education requirements are met and approximately how high the expected salary would be. 
+
+
 
 # TO BE
 In order to keep the process lean and to reach a stable process flow, the project team decided to split the former AS IS process into three single processes. This approach ensures that the single processes can be used as a trigger for other ones and that each application can be processed as an instance.
