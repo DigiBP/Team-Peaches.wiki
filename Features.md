@@ -1,8 +1,7 @@
 In this chapter, the developed features regarding digitalization, automation, and innovation are described.
 > Justifications are always written as a blockquote!
 
-# Digitalization and Automation Features
-These features were developed and released within sprint 2 and 3.
+# Digitalization and Automation
 
 ## Trigger for process 1
 The first process is started using Postman. The message contains a draft job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process is simulated with postman. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
@@ -63,16 +62,21 @@ Send Approximate Salary, Maximum Salary and link to application form
 ## Save applicants data and files in data base
 
 
-# Innovation Features
-These features evolved during sprint 4.
+# Innovation
 
-## Feature y
+## Applicant-Position-Fit
+Automated salary request possible
+
+## xy
+
+# Error Handling
 
 # Feature Backlog
 The subsequent listed features are ideas for further sprints in order to enhance the application process and to gain even more efficiency and effectiveness for all involved parties.
 
 * Candidate-position-fit with must-criteria’s regarding skill, education, and experience -> creating a profile how big the overlapping is.
-* Automated postings on social media platforms
+* Automated posting and monitoring of job ads on social media platforms
 * Automated calculation of commuter time from the current home to the possible new working place (SBB API integration)
-* Booking of responsible HR manage according to his/ her outlook calendar (Microsoft API)
-* Activity feed with incoming dossiers for digital HR office wallboard (e.g., with Jira wallboard) -> Motivation
+* Booking of responsible HR manager according to his/ her outlook calendar (Microsoft Outlook API integration)
+* Activity feed with incoming dossiers for digital HR office wallboard (e.g., with Jira) -> Motivation
+* Withdrawal of already submitted dossiers (if someone got another job or is not interested anymore)
