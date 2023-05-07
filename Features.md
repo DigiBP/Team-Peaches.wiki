@@ -44,15 +44,25 @@ google doc with link to dynamic google form
 
 ## Trigger for process 2
 
-## Check if diploma criteria are fulfilled
+## Business rule task: Check if diploma criteria are fulfilled
+This business rule task aims to verify if a potential job candidate meets the minimum diploma requirement for the position they are interested in. Each job has an assigned wage grade, ranging from 1 to 38, with higher wage grades requiring more advanced diplomas. By using a decision table (DRD 1.0 Diploma Criteria Fulfilled), the task matches the wage grade of the advertised job with the diploma information provided by the candidate on their salary request form. Its purpose is to promptly reject candidates who do not meet the minimum diploma requirements and avoid inaccurate salary estimates due to ineligible candidates.
+After completing the task, the variable "diplomacriterafulfilled" is assigned a value of either true or false. This variable is utilized by the subsequent exclusive gateway to determine whether to proceed with salary estimation or reject the candidate altogether.
 
-## Get maximum salary
+## Business rule task: Get Maximum Salary
+The objective of this business rule task is to determine the maximum yearly salary for the job of interest, based on the assigned wage grade. To accomplish this, the task employs a decision table (DRD 2.1 Get Salary) that references an internal company list to determine the maximum salary for the relevant wage grade.
+Once the task is complete, the integer variable "max_salary" is assigned the appropriate value. This variable is then utilized by the subsequent task, "Calculate Approximate Salary," to estimate the salary.
 
-## Get deduction factor
+## Business rule task: Get Deduction Factor
+The objective of this business rule task is to determine the deduction factor that will reduce the maximum salary based on the potential applicant's age, experience, and diploma. The task employs a Decision Requirements Diagram (DRD 2.2 Deduction Factor in Percentage) consisting of four decision tables to compute the percentage by which the maximum salary will be lowered for salary estimation. These decision tables embody the HR department's approach for calculating the salaries of new employees, which serves as the foundation for salary negotiations during interviews and is based on experience.
+The first three decision tables compute the percentage deduction for young workers, those with less experience, and those with lower diplomas. The input data include the age, professional experience, diploma information provided by the potential applicant, as well as the wage grade of the advertised job. The results of these decision tables are then fed into the final decision table, which aggregates the deductions and returns the value of the "deduction_factor" variable as a double data type. This variable is then utilized by the subsequent task, "Calculate Approximate Salary," to estimate the salary.
 
-## get child and educational allowances
+## Business rule task: Get Child and Educational Allowances
+The goal of this business rule task is to determine the rates for eventual child and educational allowances that depend on the cantonal regulations of the job’s office location. It's worth noting that the company has three different locations, each with distinct cantonal rates. (Side note: For simplicity, only child allowances for children under 16 years and educational allowances for children between 16 and 25 years are considered, and it is assumed that the applying candidate will receive these allowances.)
+To obtain the relevant rates, a decision table is utilized that takes the office location of the advertised job as input data. The rates are then recorded in the integer variables "child_allowances" and "educational_allowances," and stored in the "allowances" result variable as a list. As a result, the implementation's "Map decision result" is of type singleResult, rather than singleEntry, which is used in other business rule tasks.
 
 ## Calculate approximate salary
+The objective of this business rule task is to estimate the salary for the potential applicant based on the data obtained from previous business rule tasks. To perform this calculation, the task employs an expression that subtracts the percentage calculated in the "Get Deduction Factor" task from the maximum salary. Following this step, the task multiplies the child and educational allowances by 12 and adds the result to the previous calculation to arrive at an estimated yearly salary.
+Expression: _#{max_salary * (100 + deduction_factor) / 100 + 12 *child_allowances + 12 * educational_allowances}_
 
 ## Send salary and link to applicant
 Send Approximate Salary, Maximum Salary and link to application form
