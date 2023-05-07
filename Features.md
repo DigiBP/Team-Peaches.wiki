@@ -50,7 +50,7 @@ After completing the task, the variable "diplomacriterafulfilled" is assigned a 
 
 ## Business rule task: Get Maximum Salary
 The objective of this business rule task is to determine the maximum yearly salary for the job of interest, based on the assigned wage grade. To accomplish this, the task employs a decision table (DRD 2.1 Get Salary) that references an internal company list to determine the maximum salary for the relevant wage grade.
-Once the task is complete, the integer variable "max_salary" is assigned the appropriate value. This variable is then utilized by the subsequent task, "Calculate Approximate Salary," to estimate the salary.
+Once the task is complete, the integer variable "max_salary" is assigned the appropriate value. This variable is then utilized by the subsequent task, "Calculate Approximate Salary," to estimate the salary and can be used to inform the potential applicant about the future maximum.
 
 ## Business rule task: Get Deduction Factor
 The objective of this business rule task is to determine the deduction factor that will reduce the maximum salary based on the potential applicant's age, experience, and diploma. The task employs a Decision Requirements Diagram (DRD 2.2 Deduction Factor in Percentage) consisting of four decision tables to compute the percentage by which the maximum salary will be lowered for salary estimation. These decision tables embody the HR department's approach for calculating the salaries of new employees, which serves as the foundation for salary negotiations during interviews and is based on experience.
