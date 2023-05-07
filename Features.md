@@ -62,6 +62,7 @@ To obtain the relevant rates, a decision table is utilized that takes the office
 
 ## Calculate approximate salary
 The objective of this business rule task is to estimate the salary for the potential applicant based on the data obtained from previous business rule tasks. To perform this calculation, the task employs an expression that subtracts the percentage calculated in the "Get Deduction Factor" task from the maximum salary. Following this step, the task multiplies the child and educational allowances by 12 and adds the result to the previous calculation to arrive at an estimated yearly salary.
+
 Expression: _#{max_salary * (100 + deduction_factor) / 100 + 12 *child_allowances + 12 * educational_allowances}_
 
 ## Send salary and link to applicant
