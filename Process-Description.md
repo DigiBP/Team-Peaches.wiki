@@ -1,4 +1,4 @@
-# AS IS Situation
+# AS IS
 The AS IS process is described and modelled as a strategic process model according to Freund & Rücker (Freund & Rücker, 2019). This enables the involved stakeholders a basic understanding of the current situation on a high level.
 
 ## Stakeholder
