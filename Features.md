@@ -65,7 +65,7 @@ The objective of this business rule task is to estimate the salary for the poten
 
 Expression: _#{max_salary * (100 + deduction_factor) / 100 + 12 *child_allowances + 12 * educational_allowances}_
 
-## Send salary and link to applicant
+## Send salary, link and security key to applicant
 Send Approximate Salary, Maximum Salary and link to application form
 
 ## Confirm reception of dossier
