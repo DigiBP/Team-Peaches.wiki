@@ -21,7 +21,7 @@ The AS IS process is a manual process without digital links. The process offers 
 # TO BE
 In order to keep the process lean and to reach a stable process flow, the project team decided to split the former AS IS process into three single processes. This approach ensures that the single processes can be used as a trigger for other ones and that each job ad, each salary request and each job application can be processed as a single process instance.
 
-## Stakeholders
+## Stakeholder
 | **Role** | **Description** |
 | :--- | :--- |
 | Applicant  | Potential candidates who read the job advertisement and are interested in the position and maybe submit their application dossier in order to get an invitation for a first interview.  |
