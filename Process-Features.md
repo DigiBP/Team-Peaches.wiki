@@ -1,7 +1,7 @@
 In this chapter, the developed features regarding digitalization, automation, and innovation are described.
 > Justifications are always written as a blockquote!
 
-# Digitalization and Automation
+# Process 1: Job Advertisement to Shortlist
 
 ## Trigger for process 1
 The first process is started using Postman. The message contains a draft job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process is simulated with postman. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
@@ -42,6 +42,9 @@ google doc with link to dynamic google form
 
 ## Delete data of rejected applicants
 
+
+# Process 2: Salary Request to Application ID
+
 ## Trigger for process 2
 
 ## Business rule task: Check if diploma criteria are fulfilled
@@ -65,22 +68,18 @@ The objective of this business rule task is to estimate the salary for the poten
 
 Expression: _#{max_salary * (100 + deduction_factor) / 100 + 12 *child_allowances + 12 * educational_allowances}_
 
-## Send salary, link and security key to applicant
+## Send salary, link and application ID to applicant
 Send Approximate Salary, Maximum Salary and link to application form
-
-## Confirm reception of dossier
-
-## Save applicants data and files in data base
-
-
-# Innovation
-
-## Applicant-Position-Fit
-Automated salary request possible
 
 ## xy
 
-# Error Handling
+# Process 3: Job Application to Storage
+
+## Save applicants data and files in data base
+
+## Confirm reception of dossier
+
+
 
 ## Feature xy
 y
