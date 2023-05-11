@@ -23,7 +23,7 @@ This step is managed with Make. A webhook is connected as execution listener to 
 
 ## Create Forms for Job Ad and store in Google Drive
 This automation is managed by Make. A webhook ist connected as listener regarding newly created job folders. As soon that happens, a specific google forms for the wage request process is generated and stored in Google drive.
-![image](https://user-images.githubusercontent.com/105595416/235839904-1445f41a-523a-44e1-8f01-9229f607ca54.png)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/e2842282-b12c-4b57-806a-8051120a3b06)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/a0e25b15-b050-4785-8b82-1c35124b4bfc)
 
 
@@ -32,6 +32,7 @@ This automation is managed by Make. A webhook ist connected as listener regardin
 ## Insert Job Information in Google Sheet of all Job Ads
 As soon the folder and the forms are in place, the workflow adds the new job ad to the "Published Jobs List" of the company, where all published jobs are listed with all important information and links to folder, form and application.
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5a1c59c7-8af1-474d-ba9a-882eccf3be8d)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/a5094a7a-00c6-4f79-bc68-5653f63d6711)
 > An overview of all ongoing job advertisements with links ensures higher efficiency for all HR employees.
 
 ## Finalize Job Form
