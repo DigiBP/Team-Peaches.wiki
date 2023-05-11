@@ -18,28 +18,29 @@ All incoming wage requests and application dossiers need to be mapped to a speci
 
 ## Create Folder for Job Advertisement and Application Sheet
 This step is managed with Make. A webhook is connected as execution listener to the Camunda workflow engine. As soon a new business key is created, the Make scenario generates using HTTP request a new folder for that particular job advertisement on Google drive.
-![image](https://user-images.githubusercontent.com/105595416/235839486-a9137f88-bf3f-444f-9e89-ff93aa5955fd.png)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5ace9e3d-0d6c-41bd-80dd-b3ffc0e6df90)
 > The automated generation of folders ensures that the folder structure stays consistent in naming and definition.
 
 ## Create Forms for Job Ad and store in Google Drive
 This automation is managed by Make. A webhook ist connected as listener regarding newly created job folders. As soon that happens, a specific google forms for the wage request process is generated and stored in Google drive.
 ![image](https://user-images.githubusercontent.com/105595416/235839904-1445f41a-523a-44e1-8f01-9229f607ca54.png)
-![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/18cbf7a7-99e9-4345-a4ba-3c19d9f86e57)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/a0e25b15-b050-4785-8b82-1c35124b4bfc)
+
 
 > The automated way generating the main parts of the wage grade request forms ensures beside time efficiency that all relevant fields are inserted and that the structure is consistent.
 
 ## Insert Job Information in Google Sheet of all Job Ads
 As soon the folder and the forms are in place, the workflow adds the new job ad to the "Published Jobs List" of the company, where all published jobs are listed with all important information and links to folder, form and application.
-![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/b1087349-84e2-4a8e-a61d-7f2ebd219ca7)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5a1c59c7-8af1-474d-ba9a-882eccf3be8d)
 > An overview of all ongoing job advertisements with links ensures higher efficiency for all HR employees.
 
 ## Finalize Job Form
 Once the job ad overview list is updated, the HR Manager receives a task for finalizing the job form. 
 > The manual final check and adaption ensures that each job form is specified to its related job advertisement.
 
-## Post Job Advertisement 
+## Post Job Advertisement with link to Google Form
 As soon the HR Manager approves the specified job form in the previous task, the workflow, orechstrated by MAKE, posts the job ad with a link to the salary request form.
-![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/ad4d0a75-8d6b-4a58-8129-1d7781c67d01)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/79a4ae55-0e8b-45f8-8072-080c5fc87795)
 > The direct link to the salary request form ensures that all interested are guided to the pre-evaluation, that itself enables the mandatory application ID if this pre-evaluation is passed successfully.
 
 ## Ask line manager to review application dossiers
