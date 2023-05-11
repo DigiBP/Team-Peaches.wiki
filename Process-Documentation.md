@@ -3,34 +3,44 @@ In this chapter, the developed features regarding digitalization, automation, an
 
 # Process 1: Job Advertisement to Shortlist
 
-## Trigger for process 1
-The first process is started using Postman. The message contains a draft job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process is simulated with postman. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
+## Trigger for Process 1
+The first process is started using Postman. The message contains a draft job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process simulates an approved staff application form. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
 > Postman is the most easiest way to simulate the prior process that triggers the process in scope of this project.
 
-## Check and specify job information
-This task is semi-automated. As soon the job advertisement is checked and meta data are specified in Camunda, the data are stored in the HR system.
-> The project team decided to use a semi-automated task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, and job description).
+## Check and specify Job Information
+The HR Manager receives the task in the HR-System (Camunda), checks and specifies the job advertisement with its meta data. As soon the task is fulfilled, the following script task "Create ID (Business Key) for Job Advertisement" is triggered.
+> The project team decided to use a manual task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, and job description).
 
-## Create business key for job advertisement
-All incoming wage requests and application dossiers need to be mapped to a specific job advertisement. The specific Java Inline Script in Camunda generates a random number as business key for each job advertisement.
+## Create ID (Business Key) for Job Advertisement
+All incoming wage requests and application dossiers need to be mapped to a specific job advertisement. The specific Java Inline Script in Camunda generates automatically a random number as business key for each job advertisement. If completed, the following service task is initialised by the system.
 `execution.setVariable("instance_id", Math.floor(Math.random() * 901) + 100);`
 > Allows a clear structure and overview over a long time period. 
 
-## Create folder for job advertisement
-This step is managed with Make. a webhook is connected as execution listener to the Camunda workflow engine. As soon a new business key is created, the Make scenario generates using HTTP request a new folder for that particular job advertisement on Google drive.
+## Create Folder for Job Advertisement and Application Sheet
+This step is managed with Make. A webhook is connected as execution listener to the Camunda workflow engine. As soon a new business key is created, the Make scenario generates using HTTP request a new folder for that particular job advertisement on Google drive.
 ![image](https://user-images.githubusercontent.com/105595416/235839486-a9137f88-bf3f-444f-9e89-ff93aa5955fd.png)
-
 > The automated generation of folders ensures that the folder structure stays consistent in naming and definition.
 
-## Create forms for job ad and store in Google drive
+## Create Forms for Job Ad and store in Google Drive
 This automation is managed by Make. A webhook ist connected as listener regarding newly created job folders. As soon that happens, a specific google forms for the wage request process is generated and stored in Google drive.
 ![image](https://user-images.githubusercontent.com/105595416/235839904-1445f41a-523a-44e1-8f01-9229f607ca54.png)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/18cbf7a7-99e9-4345-a4ba-3c19d9f86e57)
+
 > The automated way generating the main parts of the wage grade request forms ensures beside time efficiency that all relevant fields are inserted and that the structure is consistent.
 
-## Insert job information in job overview/ history
+## Insert Job Information in Google Sheet of all Job Ads
+As soon the folder and the forms are in place, the workflow adds the new job ad to the "Published Jobs List" of the company, where all published jobs are listed with all important information and links to folder, form and application.
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/b1087349-84e2-4a8e-a61d-7f2ebd219ca7)
+> An overview of all ongoing job advertisements with links ensures higher efficiency for all HR employees.
 
-## Post job advertisement 
-google doc with link to dynamic google form
+## Finalize Job Form
+Once the job ad overview list is updated, the HR Manager receives a task for finalizing the job form. 
+> The manual final check and adaption ensures that each job form is specified to its related job advertisement.
+
+## Post Job Advertisement 
+As soon the HR Manager approves the specified job form in the previous task, the workflow, orechstrated by MAKE, posts the job ad with a link to the salary request form.
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/ad4d0a75-8d6b-4a58-8129-1d7781c67d01)
+> The direct link to the salary request form ensures that all interested are guided to the pre-evaluation, that itself enables the mandatory application ID if this pre-evaluation is passed successfully.
 
 ## Ask line manager to review application dossiers
 
