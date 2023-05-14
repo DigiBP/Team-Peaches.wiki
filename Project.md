@@ -14,18 +14,49 @@ The project is organized in an agile way with several sprints. With this approac
 
 ## 🏃 Sprint 1 -> Getting ready
 
-**Sprint goal** 
+**Sprint goal:** 
 Organize team and getting ready for the project
 
-**Sprint main tasks**
+**Sprint content**
 * Compile project group
 * Define working mode and repository
 * Get needed basic knowledge (lessons)
 * Decide what general topic field/ use case the project is related to
 
-## 🏃 Sprint 2
-## 🏃 Sprint 3
-## 🏃 Sprint 4
+## 🏃 Sprint 2 -> Catch current situation
+**Sprint goal:**
+Catch current AS IS situation 
+
+**Sprint content**
+* Define and describe use case
+* Describe and model AS IS process
+
+## 🏃 Sprint 3 -> Define future situation
+**Sprint goal:** 
+Redefine the process as TO BE for the future state 
+
+**Sprint content**
+* Split AS IS into several TO BE processes
+* Redefine procedures
+* Prepare for digitalization and automation 
+
+## 🏃 Sprint 4 -> Digitalize and Automate
+**Sprint goal:** 
+Digitalize and automate the redesigned TO BE processes
+
+**Sprint content**
+* Build and connect MAKE scenarios
+* Generate and connect forms, templates and storages
+* ensure a stable and smooth running process
+
+## 🏃 Sprint 5 -> Innovate
+**Sprint goal:** 
+Enhance digitalized and automated processes with error handling and innovation
+
+**Sprint content**
+* add error handling feature
+* add uncommon steps as innovation feature
+* ensure a stable and smooth running process
 
 # 💻 Tool Landscape
 The project team decided to use three main applications/ suites to realize the project. Camunda is used as a workflow engine, while MAKE provides the connections as a no-code integration and automation platform and the google suite ensures needed forms, sheets, and data storages.
