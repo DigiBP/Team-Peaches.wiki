@@ -2,6 +2,7 @@ In this chapter, the developed features regarding digitalization, automation, an
 > Justifications are always written as a blockquote!
 
 # Process 1: Job Advertisement to Shortlist
+add process picture once finalized
 
 ## Trigger for Process 1
 The first process is started using Postman. The message contains a draft job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process simulates an approved staff application form. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
@@ -60,11 +61,10 @@ tbd
 tbd
 
 # Process 2: Salary Request to Application ID
+add process picture once finalized
 
 ## Trigger for process 2
 Each job advertisement has a direct link to the salary request form. Each time such a form is sent, the process is triggered. 
-![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/515c603e-c601-42f3-8089-d913e75b889c)
-![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/9d42ea17-00f3-48b4-bde3-a3cb78584cdf)
 
 ## Business rule task: Check if diploma criteria are fulfilled
 This business rule task aims to verify if a potential job candidate meets the minimum diploma requirement for the position they are interested in. Each job has an assigned wage grade, ranging from 1 to 38, with higher wage grades requiring more advanced diplomas. By using a decision table (DRD 1.0 Diploma Criteria Fulfilled), the task matches the wage grade of the advertised job with the diploma information provided by the candidate on their salary request form. Its purpose is to promptly reject candidates who do not meet the minimum diploma requirements and avoid inaccurate salary estimates due to ineligible candidates.
@@ -94,7 +94,7 @@ The system sends automatically an E-Mail to the respective candidate with the es
 tbd
 
 # Process 3: Job Application to Storage
-add process picture
+add process picture once finalized
 
 ## Trigger for process 3
 tbd
