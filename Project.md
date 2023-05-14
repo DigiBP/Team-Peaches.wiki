@@ -12,8 +12,14 @@ The purpose of the project is to learn how to digitize business processes on the
 # ⏩ Project Organization and Structure
 The project is organized in an agile way with several sprints. With this approach the project team gains the flexibility regarding the end solution, which is not clear at the start and even during the project. The several sprints contain the subsequent described goal and content. One sprint takes 3 weeks in time.
 
-## 🏃 Sprint 1
-table to add
+## 🏃 Sprint 1 -> Getting ready
+
+| :--- | :--- |
+| Goal  | Organize team and getting ready for the project |
+| Tasks  | •	Compile project group
+•	Define working mode and repository
+•	Get needed basic knowledge (lessons)
+•	Decide what general topic field/ use case the project is related to|
 
 ## 🏃 Sprint 2
 ## 🏃 Sprint 3
