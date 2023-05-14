@@ -14,12 +14,14 @@ The project is organized in an agile way with several sprints. With this approac
 
 ## 🏃 Sprint 1 -> Getting ready
 
-| :--- | :--- |
-| Goal  | Organize team and getting ready for the project |
-| Tasks  | •	Compile project group
-•	Define working mode and repository
-•	Get needed basic knowledge (lessons)
-•	Decide what general topic field/ use case the project is related to|
+**Sprint goal** 
+Organize team and getting ready for the project
+
+**Sprint main tasks**
+* Compile project group
+* Define working mode and repository
+* Get needed basic knowledge (lessons)
+* Decide what general topic field/ use case the project is related to
 
 ## 🏃 Sprint 2
 ## 🏃 Sprint 3
