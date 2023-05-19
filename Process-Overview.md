@@ -39,3 +39,15 @@ If a potential candidate decides to apply officially for the position, the whole
 
 ## Gains
 Thanks to the digitalized processes and involved innovation, the first shortlist includes already only candidates who are aware of their “candidate-position-fit” and the applicable salary range. Both the candidates and the hiring company do not waste time and effort for unmatching applications.
+
+* Feature Backlog
+The subsequent listed features are ideas for further sprints in order to enhance the application process and to gain even more efficiency and effectiveness for all involved parties.
+
+* Automated applicant information regarding the outcome of dossier reviews
+* Enhance applicant-position-fit with must-criteria’s regarding further skills, education, and experience -> creating a profile how big the overlap is.
+* Automated posting and monitoring of job ads on social media platforms
+* Automated calculation of commuter time from the current home to the possible new working place (SBB API integration)
+* Booking of responsible HR Manager according to his/ her outlook calendar (Microsoft Outlook API integration)
+* Activity feed with incoming dossiers for digital HR office wallboard -> Motivation
+* Possibility to withdraw an already submitted dossier (if someone got another job or is not interested anymore)
+* Extract anonymised data of applicants and process performance -> Train AI model and derive optimizations based on data
