@@ -45,19 +45,10 @@ As soon the HR Manager approves the specified job form in the previous task, the
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/d04ae22f-8398-434c-8691-184a79eba84d)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5e61ab5d-5d66-446a-8885-0b2dc7ae4281)
 
-## Ask line manager to review application dossiers
+## Deactivate Job Advertisement & Google Forms
 tbd
 
-## Send rejection to not suitable applicants
-tbd
-
-## Invite desirable applicants
-tbd
-
-## Extract statistical data about published job advertisement
-tbd
-
-## Delete data of rejected applicants
+## Review and Categorize Application Dossiers
 tbd
 
 # Process 2: Salary Request to Application ID
@@ -96,27 +87,20 @@ tbd
 # Process 3: Job Application to Storage
 add process picture once finalized
 
-## Trigger for process 3
+## Trigger for Process 3
 tbd
 
-## Save data and files in data base
+## Save Data and Files in Data Base
 tbd
 
-## Error handling: Application ID not valid
+## Error handling: Application ID not valid & send Mail invalid Application ID
 tbd
 
-## Confirm reception of dossier
+## Confirm Reception of Dossier
 tbd
 
-## Generate AI picture of motivation letter and store it data base
+## Compare CV with Job Description
 tbd
 
-# Feature Backlog
-The subsequent listed features are ideas for further sprints in order to enhance the application process and to gain even more efficiency and effectiveness for all involved parties.
-
-* Candidate-position-fit with must-criteria’s regarding further skills, education, and experience -> creating a profile how big the overlap is.
-* Automated posting and monitoring of job ads on social media platforms
-* Automated calculation of commuter time from the current home to the possible new working place (SBB API integration)
-* Booking of responsible HR Manager according to his/ her outlook calendar (Microsoft Outlook API integration)
-* Activity feed with incoming dossiers for digital HR office wallboard -> Motivation
-* Possibility to withdraw an already submitted dossier (if someone got another job or is not interested anymore)
+## Generate and store AI picture of Motivation Description
+tbd
