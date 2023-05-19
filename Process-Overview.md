@@ -40,7 +40,7 @@ If a potential candidate decides to apply officially for the position, the whole
 ## Gains
 Thanks to the digitalized processes and involved innovation, the first shortlist includes already only candidates who are aware of their “candidate-position-fit” and the applicable salary range. Both the candidates and the hiring company do not waste time and effort for unmatching applications.
 
-* Feature Backlog
+# Feature Backlog
 The subsequent listed features are ideas for further sprints in order to enhance the application process and to gain even more efficiency and effectiveness for all involved parties.
 
 * Automated applicant information regarding the outcome of dossier reviews
