@@ -59,11 +59,15 @@ As soon the HR- and the line manager have confirmed the process step of review a
 add process picture once finalized
 
 ## Trigger for process 2
-Each job advertisement has a direct link to the salary request form. Each time such a form is sent, the process is triggered. 
+Each job advertisement has a direct link to the salary request form. Each time such a form is sent, the process is triggered. Handled by a Make scenario, the system generates a new line within the google spreadsheet that collects all wage requests.
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/1c7f4526-4a97-4d92-9450-9008699713e5)
+ 
 
 ## Business rule task: Check if diploma criteria are fulfilled
 This business rule task aims to verify if a potential job candidate meets the minimum diploma requirement for the position they are interested in. Each job has an assigned wage grade, ranging from 1 to 38, with higher wage grades requiring more advanced diplomas. By using a decision table (DRD 1.0 Diploma Criteria Fulfilled), the task matches the wage grade of the advertised job with the diploma information provided by the candidate on their salary request form. Its purpose is to promptly reject candidates who do not meet the minimum diploma requirements and avoid inaccurate salary estimates due to ineligible candidates.
 After completing the task, the variable "diplomacriterafulfilled" is assigned a value of either true or false. This variable is utilized by the subsequent exclusive gateway to determine whether to proceed with salary estimation or reject the candidate altogether.
+If the candidate is not suitable for the open position, he or she gets automatically an answer by the system. This is managed by Make:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/76b0c760-e880-4ef8-8c6e-4575e38b6901)
 
 ## Business rule task: Get Maximum Salary
 The objective of this business rule task is to determine the maximum yearly salary for the job of interest, based on the assigned wage grade. To accomplish this, the task employs a decision table (DRD 2.1 Get Salary) that references an internal company list to determine the maximum salary for the relevant wage grade.
@@ -83,16 +87,22 @@ The objective of this business rule task is to estimate the salary for the poten
 Expression: _#{max_salary * (100 + deduction_factor) / 100 + 12 *child_allowances + 12 * educational_allowances}_
 
 ## Send Salary, Application ID and Link to Applicant
-The system sends automatically an E-Mail to the respective candidate with the estimated approximate salary, the application ID as security key and the direct link to the form "Upload Application". 
-
+The system sends automatically an E-Mail to the respective candidate with the estimated approximate salary, the application ID as a security key and the direct link to the form "Upload Application". Beside that, the applicant receives a summary of all data that were submitted within the salary request. This is handled by a Make scenario:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/637b69ed-9813-4c33-a393-69cfa313de6e)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/4c9789e5-8d79-4a89-a338-32ccf5e57e7a)
+ 
 ## Save estimated Salary and Application ID
-tbd
+As soon the applicant is informed about the results of the pre-check, the system saves these results for each wage request. This is handled by a Make scenario:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/38c1b783-5c4d-4e41-a544-2425aefaeb05)
+> The more information about an applicant, the better. With this step, it is ensured that the hiring team exactly knows what results an applicant received and which pre-ckecks were done. That enables the team on the one hand, that they can provide a consistent offer once it comes to the end of a hiring process, on the other hand they have the possibility to deny applicants that would be in a wage range that is not covered by this position.
 
 # Process 3: Job Application to Storage
 add process picture once finalized
 
 ## Trigger for Process 3
-tbd
+Each candidate who successfully closed the pre-check receives an E-Mail with a direct link to the form "Upload Application" and the needed application ID as a security key. Each time a candidate uploads an application with a CV and a short motivation description (one sentence inclusive 5 adjectives, comma-separated), the process is started by a Make scenario:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/013f8013-6a65-478e-aa9d-727f5e563063)
+
 
 ## Save Data and Files in Data Base
 tbd
