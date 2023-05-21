@@ -10,7 +10,7 @@ The first process is started using Postman. The message contains a draft job adv
 
 ## Check and specify Job Information
 The HR Manager receives the task in the HR-System (Camunda), checks and specifies the job advertisement with its meta data. As soon the task is fulfilled, the following script task "Create ID (Business Key) for Job Advertisement" is triggered.
-> The project team decided to use a manual task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, and job description).
+> The project team decided to use a manual task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, job description, and advertisiement duration).
 
 ## Create ID (Business Key) for Job Advertisement
 All incoming wage requests and application dossiers need to be mapped to a specific job advertisement. The specific Java Inline Script in Camunda generates automatically a random number as business key for each job advertisement. If completed, the following service task is initialised by the system.
@@ -45,11 +45,15 @@ As soon the HR Manager approves the specified job form in the previous task, the
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/d04ae22f-8398-434c-8691-184a79eba84d)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5e61ab5d-5d66-446a-8885-0b2dc7ae4281)
 
-## Deactivate Job Advertisement & Google Forms
-tbd
-
 ## Review and Categorize Application Dossiers
-tbd
+After the initially defined advertisement period came to an end, both, the HR and the line manager receives a task to review and categorize all dossiers. The categorization is built on three groups: Group A = suitable, group B = maybe suitable and group C = non-suitable. This task is still manual and needs often a collaboration between the involved people. Thanks to the integrated pre-checks, the number of non-suitable dossiers is markably lower.
+> The final dossier check and categorization is a manual task in collaboration between the HR- and the line manager. This ensures that the best suitable applicants in terms of culture, education, and experience get ranked in group A.
+
+
+## Deactivate Job Advertisement & Google Forms
+As soon the HR- and the line manager have confirmed the process step of review and categorization, the HR manager receives the task to deactivate the job advertisement. Once the job ad is taken down, the individual google form "Wage request" of that specific job ad is deactivated and the status of the job ad in the list "PublishedJobsInformation" is adapted to closed. This is handled as a Make scenario:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/d7453d37-d4a3-40e8-9fb7-2a0cad089ec1)
+
 
 # Process 2: Salary Request to Application ID
 add process picture once finalized
