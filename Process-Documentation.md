@@ -103,15 +103,23 @@ add process picture once finalized
 Each candidate who successfully closed the pre-check receives an E-Mail with a direct link to the form "Upload Application" and the needed application ID as a security key. Each time a candidate uploads an application with a CV and a short motivation description (one sentence inclusive 5 adjectives, comma-separated), the process is started by a Make scenario:
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/013f8013-6a65-478e-aa9d-727f5e563063)
 
-
 ## Save Data and Files in Data Base
-tbd
+All uploaded data are automatically saved on google drive by the system, this is handled by a Make scenario:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/4941b258-fa07-42f1-ad1d-9bfaa151e58b)
+
+For each applicant, the system generates a new folder with his or her name and saves the CV:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/116d4920-4118-41ca-9c24-54a475c4dd03)
+
+Additionally, all further data like motivation description and a direct link to the CV are saved within the list of all applicants for that specific job position:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/8facace0-a9be-4359-ac66-123b606e3da3)
 
 ## Error handling: Application ID not valid & send Mail invalid Application ID
 tbd
 
 ## Confirm Reception of Dossier
-tbd
+Once the storage of an uploaded application was successful, the respective applicant receives an automated confirmation E-Mail, this is handled by a Make scenario:
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/6d585c4e-50e7-48c5-97d2-91aa9494ec98)
+![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/8ba23698-023d-4e1a-b958-6cda601b18ac)
 
 ## Compare CV with Job Description
 tbd
