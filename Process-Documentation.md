@@ -66,7 +66,9 @@ Each job advertisement has a direct link to the salary request form. Each time s
 
 ## Business rule task: Check if diploma criteria are fulfilled
 This business rule task aims to verify if a potential job candidate meets the minimum diploma requirement for the position they are interested in. Each job has an assigned wage grade, ranging from 1 to 38, with higher wage grades requiring more advanced diplomas. By using a decision table (DRD 1.0 Diploma Criteria Fulfilled), the task matches the wage grade of the advertised job with the diploma information provided by the candidate on their salary request form. Its purpose is to promptly reject candidates who do not meet the minimum diploma requirements and avoid inaccurate salary estimates due to ineligible candidates.
-![DRD_1 0_Diploma_Criteria](https://github.com/DigiBP/Team-Peaches/assets/105595416/59554f78-438c-4652-90a0-99944fc78441)
+![DRD_1 0_Diploma_Criteria](https://github.com/DigiBP/Team-Peaches/assets/105595416/6e3580df-0e6b-4d3e-b4d0-416dbedea172)
+
+
 After completing the task, the variable "diplomacriterafulfilled" is assigned a value of either true or false. This variable is utilized by the subsequent exclusive gateway to determine whether to proceed with salary estimation or reject the candidate altogether.
 If the candidate is not suitable for the open position, he or she gets automatically an answer by the system. This is managed by Make:
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/76b0c760-e880-4ef8-8c6e-4575e38b6901)
@@ -74,17 +76,23 @@ If the candidate is not suitable for the open position, he or she gets automatic
 ## Business rule task: Get Maximum Salary
 The objective of this business rule task is to determine the maximum yearly salary for the job of interest, based on the assigned wage grade. To accomplish this, the task employs a decision table (DRD 2.1 Get Salary) that references an internal company list to determine the maximum salary for the relevant wage grade.
 Once the task is complete, the integer variable "max_salary" is assigned the appropriate value. This variable is then utilized by the subsequent task, "Calculate Approximate Salary," to estimate the salary and can be used to inform the potential applicant about the future maximum.
-![DRD_2 1_Get_Salary](https://github.com/DigiBP/Team-Peaches/assets/105595416/dd727d05-85e5-44fd-8659-aba0d7295676)
+![DRD_2 1_Get_Salary](https://github.com/DigiBP/Team-Peaches/assets/105595416/f7730ba9-61a8-46b9-ab9f-e08f72ce4767)
+
 
 ## Business rule task: Get Deduction Factor
 The objective of this business rule task is to determine the deduction factor that will reduce the maximum salary based on the potential applicant's age, experience, and diploma. The task employs a Decision Requirements Diagram (DRD 2.2 Deduction Factor in Percentage) consisting of four decision tables to compute the percentage by which the maximum salary will be lowered for salary estimation. These decision tables embody the HR department's approach for calculating the salaries of new employees, which serves as the foundation for salary negotiations during interviews and is based on experience.
 The first three decision tables compute the percentage deduction for young workers, those with less experience, and those with lower diplomas. The input data include the age, professional experience, diploma information provided by the potential applicant, as well as the wage grade of the advertised job. The results of these decision tables are then fed into the final decision table, which aggregates the deductions and returns the value of the "deduction_factor" variable as a double data type. This variable is then utilized by the subsequent task, "Calculate Approximate Salary," to estimate the salary.
-![DRD_2 2_Deduction_factor](https://github.com/DigiBP/Team-Peaches/assets/105595416/2c903914-5834-41bb-b366-62be76c4ab9d)
+![DRD_2 2_Deduction_factor_age_factor](https://github.com/DigiBP/Team-Peaches/assets/105595416/d04e32a6-8fdb-40a7-972c-29422fc6f826)
+![DRD_2 2_Deduction_factor_diploma_factor](https://github.com/DigiBP/Team-Peaches/assets/105595416/251ee1da-01c2-4f82-b665-e5fc7b2ca390)
+![DRD_2 2_Deduction_factor_experience_factor](https://github.com/DigiBP/Team-Peaches/assets/105595416/afd4920b-5db4-4fe2-a2ec-2f4e044d1ca7)
+![DRD_2 2_Deduction_factor](https://github.com/DigiBP/Team-Peaches/assets/105595416/15aea25c-c8bf-4bbf-835e-0c949c4d3943)
+
 
 ## Business rule task: Get Child and Educational Allowances
 The goal of this business rule task is to determine the rates for eventual child and educational allowances that depend on the cantonal regulations of the job’s office location. It's worth noting that the company has three different locations, each with distinct cantonal rates. (Side note: For simplicity, only child allowances for children under 16 years and educational allowances for children between 16 and 25 years are considered, and it is assumed that the applying candidate will receive these allowances.)
 To obtain the relevant rates, a decision table is utilized that takes the office location of the advertised job as input data. The rates are then recorded in the integer variables "child_allowances" and "educational_allowances," and stored in the "allowances" result variable as a list. As a result, the implementation's "Map decision result" is of type singleResult, rather than singleEntry, which is used in other business rule tasks.
-![DRD_2 3_Child_Allowances](https://github.com/DigiBP/Team-Peaches/assets/105595416/03df06e9-5cc7-4450-90dd-72c7dee4682a)
+![DRD_2 3_Child_Allowances](https://github.com/DigiBP/Team-Peaches/assets/105595416/dcbc4a6a-08f8-41d3-8b31-2bbe462c5507)
+
 
 ## Calculate approximate salary
 The objective of this business rule task is to estimate the salary for the potential applicant based on the data obtained from previous business rule tasks. To perform this calculation, the task employs an expression that subtracts the percentage calculated in the "Get Deduction Factor" task from the maximum salary. Following this step, the task multiplies the child and educational allowances by 12 and adds the result to the previous calculation to arrive at an estimated yearly salary.
