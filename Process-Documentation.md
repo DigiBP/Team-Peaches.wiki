@@ -6,12 +6,12 @@ In this chapter, the developed features regarding digitalization, automation, an
 
 
 ## Trigger for Process 1
-The first process is started using Postman. The message contains a draft job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process simulates an approved staff application form. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code is stored in this code repository.
+The first process is started using Postman. The message contains a draft job advertisement from a previous process that is out of scope in this project. The incoming message from the previous process simulates an approved staff application form. It is a POST command to _https://digibp.herokuapp.com/engine-rest/message_. Body type raw with JSON, the needed code with an example is stored in the code repository.
 > Postman is the most easiest way to simulate the prior process that triggers the process in scope of this project.
 
 ## Check and specify Job Information
 The HR Manager receives the task in the HR-System (Camunda), checks and specifies the job advertisement with its meta data. As soon the task is fulfilled, the following script task "Create ID (Business Key) for Job Advertisement" is triggered.
-> The project team decided to use a manual task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, job description, and advertisiement duration).
+> The project team decided to use a manual task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, job description, and advertisement duration).
 
 ## Create ID (Business Key) for Job Advertisement
 All incoming wage requests and application dossiers need to be mapped to a specific job advertisement. The specific Java Inline Script in Camunda generates automatically a random number as business key for each job advertisement. If completed, the following service task is initialised by the system.
@@ -19,7 +19,7 @@ All incoming wage requests and application dossiers need to be mapped to a speci
 > Allows a clear structure and overview over a long time period. 
 
 ## Create Folder for Job Advertisement and Application Sheet
-This step is managed with Make. A webhook is connected as execution listener to the Camunda workflow engine. As soon a new business key is created, the Make scenario generates using HTTP request a new folder for that particular job advertisement on Google drive.
+This step is managed with Make. A webhook is connected as execution listener to the Camunda workflow engine. As soon a new business key is created, the Make scenario generates by using an HTTP request a new folder for that particular job advertisement on Google drive.
 > The automated generation of folders ensures that the folder structure stays consistent in naming and definition.
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5ace9e3d-0d6c-41bd-80dd-b3ffc0e6df90)
 
@@ -31,17 +31,17 @@ This automation is managed by Make. A webhook ist connected as listener regardin
 
 ## Insert Job Information in Google Sheet of all Job Ads
 As soon the folder and the forms are in place, the workflow adds the new job ad to the "Published Jobs List" of the company, where all published jobs are listed with all important information and links to folder, form and application.
-> An overview of all ongoing job advertisements with links ensures higher efficiency for all HR employees.
+> An overview of all ongoing job advertisements with links ensures higher efficiency by having a central single point of information for all HR employees.
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5a1c59c7-8af1-474d-ba9a-882eccf3be8d)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/a5094a7a-00c6-4f79-bc68-5653f63d6711)
 
 ## Finalize Job Form
 Once the job ad overview list is updated, the HR Manager receives a task for finalizing the job form. 
-> The manual final check and adaption ensures that each job form is specified to its related job advertisement.
+> The manual final check and adaption ensures that each job form is specified to its related job advertisement. A specified (marketing) title can be added, also a suitable picture of the team or the office is possible. Furthermore, the usage of a dynamic/ separate wage request form for each job makes it possible to have all files and forms of a job in one storage folder.
 
 ## Post Job Advertisement with link to Google Form
 As soon the HR Manager approves the specified job form in the previous task, the workflow, orechstrated by MAKE, posts the job ad with a link to the salary request form.
-> The direct link to the salary request form ensures that all interested are guided to the pre-evaluation, that itself enables the mandatory application ID if this pre-evaluation is passed successfully.
+> The direct link to the salary request form ensures that all interested candidates are guided to the pre-evaluation, that itself enables the mandatory application ID if this pre-evaluation is passed successfully.
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/79a4ae55-0e8b-45f8-8072-080c5fc87795)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/d04ae22f-8398-434c-8691-184a79eba84d)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5e61ab5d-5d66-446a-8885-0b2dc7ae4281)
@@ -52,7 +52,7 @@ After the initially defined advertisement period came to an end, both, the HR an
 
 
 ## Deactivate Job Advertisement & Google Forms
-As soon the HR- and the line manager have confirmed the process step of review and categorization, the HR manager receives the task to deactivate the job advertisement. Once the job ad is taken down, the individual google form "Wage request" of that specific job ad is deactivated and the status of the job ad in the list "PublishedJobsInformation" is adapted to closed. This is handled as a Make scenario:
+As soon the HR- and the line manager have confirmed the process step of review and categorization, the HR manager receives the task to deactivate the job advertisements. Once the job ads are taken down from all platforms, the individual google form "Wage request" of that specific job ad is automatically deactivated and the status of the job ad in the list "PublishedJobsInformation" is adapted to closed. This is handled as a Make scenario:
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/d7453d37-d4a3-40e8-9fb7-2a0cad089ec1)
 
 
@@ -92,7 +92,7 @@ The objective of this business rule task is to estimate the salary for the poten
 Expression: _#{max_salary * (100 + deduction_factor) / 100 + 12 *child_allowances + 12 * educational_allowances}_
 
 ## Send Salary, Application ID and Link to Applicant
-The system sends automatically an E-Mail to the respective candidate with the estimated approximate salary, the application ID as a security key and the direct link to the form "Upload Application". Beside that, the applicant receives a summary of all data that were submitted within the salary request. This is handled by a Make scenario:
+The system sends automatically an e-mail to the respective candidate with the estimated approximate salary, the application ID as a security key and the direct link to the form "Upload Application". Beside that, the applicant receives a summary of all data that were submitted within the salary request. This is handled by a Make scenario:
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/637b69ed-9813-4c33-a393-69cfa313de6e)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/4c9789e5-8d79-4a89-a338-32ccf5e57e7a)
  
@@ -105,14 +105,14 @@ As soon the applicant is informed about the results of the pre-check, the system
 ![3 0_Job_Application_to_Storage](https://github.com/DigiBP/Team-Peaches/assets/105595416/c2b4d411-3e6f-48d0-87fb-156c83c81df5)
 
 ## Trigger for Process 3
-Each candidate who successfully closed the pre-check receives an E-Mail with a direct link to the form "Upload Application" and the needed application ID as a security key. Each time a candidate uploads an application with a CV and a short motivation description (one sentence inclusive 5 adjectives, comma-separated), the process is started by a Make scenario:
+Each candidate who successfully closed the pre-check receives an e-mail with a direct link to the form "Upload Application" and the needed application ID as a security key. Each time a candidate uploads an application with a CV and a short character listing (5 adjectives, comma-separated), the process is started by a Make scenario:
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/013f8013-6a65-478e-aa9d-727f5e563063)
 
 ## Save Data and Files in Data Base
 All uploaded data are automatically saved on google drive by the system, this is handled by a Make scenario:
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/4941b258-fa07-42f1-ad1d-9bfaa151e58b)
 
-For each applicant, the system generates a new folder with his or her name and saves the CV:
+For each applicant, the system generates a new folder within the respective job folder and saves the CV:
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/116d4920-4118-41ca-9c24-54a475c4dd03)
 
 Additionally, all further data like motivation description and a direct link to the CV are saved within the list of all applicants for that specific job position:
