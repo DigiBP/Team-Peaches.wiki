@@ -11,8 +11,9 @@ The first process is started using Postman. The message contains a draft job adv
 
 ## Check and specify Job Information
 The HR Manager receives the task in the HR-System (Camunda), checks and specifies the job advertisement with its meta data. As soon the task is fulfilled, the following script task "Create ID (Business Key) for Job Advertisement" is triggered.
-> The project team decided to use a manual task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, job description, and advertisement duration).
 
+> The project team decided to use a manual task because it allows the responsible HR manager to check the content of a specific job advertisement and defining relevant meta data accordingly (needed diploma, applicable wage grade, office location, job title, job description, and advertisement duration).
+![Form_1 0_Job_Information](https://github.com/DigiBP/Team-Peaches/assets/105595416/a20f04b4-23e1-46d7-b68e-1dcc4d97e217)
 ## Create ID (Business Key) for Job Advertisement
 All incoming wage requests and application dossiers need to be mapped to a specific job advertisement. The specific Java Inline Script in Camunda generates automatically a random number as business key for each job advertisement. If completed, the following service task is initialised by the system.
 `execution.setVariable("instance_id", Math.floor(Math.random() * 901) + 100);`
