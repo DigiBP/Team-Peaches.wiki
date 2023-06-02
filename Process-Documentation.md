@@ -41,16 +41,15 @@ Once the job ad overview list is updated, the HR Manager receives a task for fin
 > The manual final check and adaption ensures that each job form is specified to its related job advertisement. A specified (marketing) title can be added, also a suitable picture of the team or the office is possible. Furthermore, the usage of a dynamic/ separate wage request form for each job makes it possible to have all files and forms of a job in one storage folder.
 
 ## Post Job Advertisement with link to Google Form
-As soon the HR Manager approves the specified job form in the previous task, the workflow, orechstrated by MAKE, posts the job ad with a link to the salary request form.
+As soon the HR Manager approves the specified job form in the previous task, the workflow, orchestrated by MAKE, posts the job ad with a link to the salary request form.
 > The direct link to the salary request form ensures that all interested candidates are guided to the pre-evaluation, that itself enables the mandatory application ID if this pre-evaluation is passed successfully.
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/79a4ae55-0e8b-45f8-8072-080c5fc87795)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/d04ae22f-8398-434c-8691-184a79eba84d)
 ![image](https://github.com/DigiBP/Team-Peaches/assets/105595416/5e61ab5d-5d66-446a-8885-0b2dc7ae4281)
 
 ## Review and Categorize Application Dossiers
-After the initially defined advertisement period came to an end, both, the HR and the line manager receives a task to review and categorize all dossiers. The categorization is built on three groups: Group A = suitable, group B = maybe suitable and group C = non-suitable. This task is still manual and needs often a collaboration between the involved people. Thanks to the integrated pre-checks, the number of non-suitable dossiers is markably lower.
-> The final dossier check and categorization is a manual task in collaboration between the HR- and the line manager. This ensures that the best suitable applicants in terms of culture, education, and experience get ranked in group A.
-
+After the fixed defined advertisement period of 28 days (4 weeks) came to an end, both, the HR and the line manager receive a task to review and categorize all dossiers. The categorization is built on three groups: Group A = suitable, group B = maybe suitable and group C = non-suitable. This task is still manual and needs often a collaboration between the involved people. Thanks to the integrated pre-checks, the number of non-suitable dossiers is markably lower.
+> The dossier check and categorization is a manual task in collaboration between the HR- and the line manager. This ensures that the best suitable applicants in terms of culture, education, and experience get ranked in group A. The job ad duration is a fixed term of 28 days (4 weeks). This ensures a unified approach for all advertisements. If not enough suitable dossiers are submitted during this time period, the job advertisement process should start from scratch again, not only by posting the job ad in the same version for another period.
 
 ## Deactivate Job Advertisement & Google Forms
 As soon the HR- and the line manager have confirmed the process step of review and categorization, the HR manager receives the task to deactivate the job advertisements. Once the job ads are taken down from all platforms, the individual google form "Wage request" of that specific job ad is automatically deactivated and the status of the job ad in the list "PublishedJobsInformation" is adapted to closed. This is handled as a Make scenario:
